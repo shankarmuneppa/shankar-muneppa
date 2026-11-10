@@ -3,9 +3,53 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Array Methods 5</title>
 </head>
 <body>
-  <h1>welcome to react</h1>
+  <h2>Array Methods - Part 15</h2>
+  <p>Array: [1, 2, 3]</p>
+
+  <button onclick="myPush()">push()</button>
+  <button onclick="myPop()">pop()</button>
+  <button onclick="myShift()">myShift()</button>
+  <button onclick="myUnshift()">myUnshift()</button>
+
+  <p id="output"></p>
+
+  <script>
+    function myPush() {
+      let arr = [1, 2, 3];
+      arr.push(4);
+
+      document.getElementById("output").innerHTML = "push(4) = " + arr;
+    }
+
+    function myPop() {
+      let arr = [1, 2, 3];
+      arr.pop();
+
+      document.getElementById("output").innerHTML = "POP() = " + arr;
+    }
+
+    function myShift() {
+      let arr = [1, 2, 3];
+      arr.shift();
+
+      document.getElementById("output").innerHTML = "shift() = " + arr;
+    }
+
+    function myShift() {
+      let arr = [1, 2, 3];
+      arr.shift();
+
+      document.getElementById("output").innerHTML = "shift() = " + arr;
+    }
+    function myUnshift() {
+      let arr = [1, 2, 3];
+      arr.unshift(0);
+
+      document.getElementById("output").innerHTML = "unshift(0) = " + arr;
+    }
+  </script>
 </body>
 </html>
